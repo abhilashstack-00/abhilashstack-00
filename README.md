@@ -2,7 +2,7 @@
 
 ### Hi, I'm Abhilash
 
-Full-stack developer and CSE student in Hyderabad (B.Tech, 2024–2028). I build web apps end to end, from the interface people use to the server that keeps it fair.
+Full-stack developer and CSE student in Hyderabad (B.Tech, 2024 to 2028). I build web apps end to end, from the interface people use to the server that keeps it fair.
 
 **Open to frontend and full-stack internships** · [Portfolio](https://abhilash-k.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhilash-k-340158330/) · abhilashstudy1@gmail.com
 
@@ -27,7 +27,7 @@ UI practice: a responsive agency landing page with 6 sections built from reusabl
 `React 19` `TypeScript` `Tailwind CSS` `TanStack Router`
 
 **[Portfolio](https://github.com/abhilashstack-00/Portfolio)** · [abhilash-k.vercel.app](https://abhilash-k.vercel.app/)<br>
-My personal site, with day and night themes. Lighthouse 99–100 on mobile and desktop.<br>
+My personal site, with day and night themes. Lighthouse scores of 99 and 100 on mobile and desktop.<br>
 `React` `TypeScript` `Tailwind CSS` `Motion`
 
 ---
