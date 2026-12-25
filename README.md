@@ -30,7 +30,7 @@ A cricket match centre for phones. A simulated match bowls a ball every 3 second
 
 > A phone that loses its signal gets every ball it missed when it comes back. With 50 people watching the live site, 95% of balls arrived within 80 ms.
 
-**[Restaurant Reservation Platform](https://github.com/abhilashstack-00/Project-Restaurant_Reservation_System)** · [live demo](https://abhilashstack-00.github.io/Project-Restaurant_Reservation_System/)<br>
+**[Restaurant Reservation Platform](https://github.com/abhilashstack-00/Project-Restaurant_Reservation_System)** · [live demo](https://abhilashstack-00.github.io/Project-Restaurant_Reservation_System/) (the first login can take up to a minute)<br>
 Customers book tables and admins manage them, with JWT login and separate roles. Each party gets the smallest free table that fits, and two people can't book the same table at the same moment.<br>
 `React` `Node.js` `Express` `MongoDB` `JWT`
 
