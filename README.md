@@ -18,11 +18,11 @@ A two-player IPL auction game. Find an opponent online, invite a friend with a c
 
 <a href="https://abhilashstack-00.github.io/Ipl_game/"><img src="https://raw.githubusercontent.com/abhilashstack-00/Ipl_game/main/frontend/public/og.png" width="600" alt="IPL Strategy Arena: bid for IPL teams, score from real matches. The auction screen on a laptop and a phone."></a>
 
-**[Envault](https://github.com/abhilashstack-00/envault)** · [website](https://envault-app.onrender.com) (takes about a minute to wake up)<br>
+**[Envault](https://github.com/abhilashstack-00/envault)** · [try the demo](https://envault-demo.onrender.com/demo) (no account needed, takes about a minute to wake up)<br>
 Teams book time on their shared test servers. It suggests a free server, and a deploy check stops anyone who hasn't booked the one they're deploying to.<br>
 `React` `Node.js` `Express` `MongoDB` `JWT` `Three.js`
 
-> When 20 people ask for overlapping times at the same moment, only one gets the server. A unique index in the database decides, not a check in the code. Without it, all 20 got in. 87 tests cover the API and the website.
+> When 20 people ask for overlapping times at the same moment, only one gets the server. A unique index in the database decides, not a check in the code. Without it, all 20 got in. 97 tests cover the API and the website.
 
 **[Krikbuzz Live](https://github.com/abhilashstack-00/Krikbuzz)** · [watch the match](https://krikbuzz-production-cad50ff7.up.railway.app)<br>
 A cricket match centre for phones. A simulated match bowls a ball every 3 seconds, and fans follow the score, predict overs, chat and ask an AI about the match.<br>
